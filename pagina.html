@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comandament Central</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Panou de Control Militar</h1>
+        <div id="ceas-live" class="ceas">Se încarcă ora...</div>
+    </header>
+
+    <nav class="meniu-principal">
+        <a href="pagini/carti.html" class="btn-meniu">📖 Manuale și Cărți</a>
+        <a href="pagini/echipamente.html" class="btn-meniu">🔧 Echipamente</a>
+        <a href="pagini/misiuni.html" class="btn-meniu">🎯 Misiuni</a>
+        <a href="pagini/rapoarte.html" class="btn-meniu">📂 Rapoarte</a>
+    </nav>
+
+    <section class="galerie">
+        <div class="poza-container" onclick="deschidePoza('https://images.unsplash.com/photo-1508614999368-9260051292e5?q=80&w=600')">
+            <img src="https://images.unsplash.com/photo-1508614999368-9260051292e5?q=80&w=600" alt="Server">
+            <div class="text-poza">Infrastructură Rețea</div>
+        </div>
+        <div class="poza-container" onclick="deschidePoza('https://images.unsplash.com/photo-1510511459019-5d01a8008899?q=80&w=600')">
+            <img src="https://images.unsplash.com/photo-1510511459019-5d01a8008899?q=80&w=600" alt="Harta">
+            <div class="text-poza">Cartografiere Tactică</div>
+        </div>
+        <div class="poza-container" onclick="deschidePoza('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=600')">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=600" alt="Cod">
+            <div class="text-poza">Criptare Date</div>
+        </div>
+    </section>
+
+    <!-- Fereastra ascunsă pentru animația pozelor -->
+    <div id="modal-poza" class="modal" onclick="inchidePoza()">
+        <span class="inchide">&times;</span>
+        <img class="modal-content" id="poza-mare">
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
